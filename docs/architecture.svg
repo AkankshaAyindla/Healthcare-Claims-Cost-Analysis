@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" font-family="sans-serif" font-size="13">
+  <rect width="760" height="220" fill="#ffffff"/>
+  <text x="380" y="22" text-anchor="middle" font-size="15" font-weight="bold">Healthcare Claims Cost Analysis — Architecture (synthetic data only)</text>
+  <g>
+    <rect x="20" y="55" width="130" height="70" rx="8" fill="#e8f0fe" stroke="#4a6fa5"/>
+    <text x="85" y="82" text-anchor="middle" font-weight="bold">generate_data.py</text>
+    <text x="85" y="100" text-anchor="middle">Synthetic claims</text>
+    <text x="85" y="116" text-anchor="middle">2023–2025, seed 42</text>
+  </g>
+  <g>
+    <rect x="180" y="55" width="130" height="70" rx="8" fill="#e6f4ea" stroke="#3a7d44"/>
+    <text x="245" y="82" text-anchor="middle" font-weight="bold">etl.py</text>
+    <text x="245" y="100" text-anchor="middle">Validate, clean,</text>
+    <text x="245" y="116" text-anchor="middle">feature build</text>
+  </g>
+  <g>
+    <rect x="340" y="55" width="130" height="70" rx="8" fill="#fef7e0" stroke="#a67c00"/>
+    <text x="405" y="82" text-anchor="middle" font-weight="bold">cost_analysis.sql</text>
+    <text x="405" y="100" text-anchor="middle">SQLite: cost by proc.,</text>
+    <text x="405" y="116" text-anchor="middle">provider, cohort, trend</text>
+  </g>
+  <g>
+    <rect x="500" y="55" width="110" height="70" rx="8" fill="#fce8e6" stroke="#a50e0e"/>
+    <text x="555" y="82" text-anchor="middle" font-weight="bold">forecast.py</text>
+    <text x="555" y="100" text-anchor="middle">Trend + seasonal</text>
+    <text x="555" y="116" text-anchor="middle">OLS vs naive</text>
+  </g>
+  <g>
+    <rect x="640" y="55" width="100" height="70" rx="8" fill="#f3e8fd" stroke="#7b1fa2"/>
+    <text x="690" y="82" text-anchor="middle" font-weight="bold">visualize.py</text>
+    <text x="690" y="100" text-anchor="middle">Charts as SVG</text>
+    <text x="690" y="116" text-anchor="middle">output/*.svg</text>
+  </g>
+  <g stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="150" y1="90" x2="178" y2="90"/>
+    <line x1="310" y1="90" x2="338" y2="90"/>
+    <line x1="470" y1="90" x2="498" y2="90"/>
+    <line x1="610" y1="90" x2="638" y2="90"/>
+  </g>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#555"/></marker></defs>
+  <text x="380" y="160" text-anchor="middle">main.py CLI: generate → etl → analyze → forecast → visualize (or: python main.py all)</text>
+  <text x="380" y="182" text-anchor="middle">Data: data/claims_synthetic.csv (generated locally, gitignored) · Sample: data/sample_claims_synthetic.csv</text>
+  <text x="380" y="204" text-anchor="middle">Tests: pytest tests/ · All outputs land in output/ (gitignored except committed docs/*.svg)</text>
+</svg>

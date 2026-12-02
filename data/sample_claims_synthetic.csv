@@ -1,0 +1,501 @@
+claim_id,member_id,provider_id,provider_name,procedure_code,procedure_name,diagnosis_category,member_age_band,member_sex,service_date,claim_amount,paid_amount,claim_status,days_to_pay
+CLM-0000001,MBR-00464,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Cardiovascular,65+,F,2023-01-01,90.38,90.38,paid,42
+CLM-0000023,MBR-00806,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Mental Health,18-34,F,2023-01-01,85.75,0.0,denied,0
+CLM-0000022,MBR-00917,P002,Lakeside Medical Center,99213,"Office visit, established patient",Preventive / Screening,18-34,F,2023-01-01,120.0,120.0,paid,44
+CLM-0000021,MBR-00460,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Musculoskeletal,18-34,M,2023-01-01,81.11,81.11,paid,19
+CLM-0000020,MBR-01395,P005,Harborview Urgent Care,36415,Venipuncture / blood draw,Musculoskeletal,35-49,M,2023-01-01,31.92,31.92,paid,49
+CLM-0000019,MBR-01303,P008,Valley Diagnostic Labs,80053,Comprehensive metabolic panel,Digestive,50-64,F,2023-01-01,154.21,154.21,paid,33
+CLM-0000018,MBR-00700,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Cardiovascular,35-49,M,2023-01-01,70.77,41.45,partial,13
+CLM-0000017,MBR-01236,P003,Northgate Clinic,70450,CT head/brain without contrast,Musculoskeletal,18-34,F,2023-01-01,1144.0,1144.0,paid,24
+CLM-0000016,MBR-01087,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Mental Health,18-34,M,2023-01-01,82.19,82.19,paid,58
+CLM-0000015,MBR-01086,P006,Cedar Park Family Practice,93000,Electrocardiogram (ECG),Musculoskeletal,18-34,F,2023-01-01,81.14,81.14,paid,39
+CLM-0000014,MBR-01723,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Mental Health,50-64,M,2023-01-01,185.01,185.01,paid,18
+CLM-0000013,MBR-01439,P003,Northgate Clinic,70450,CT head/brain without contrast,Preventive / Screening,18-34,M,2023-01-01,914.14,589.24,partial,43
+CLM-0000024,MBR-00136,P002,Lakeside Medical Center,99213,"Office visit, established patient",Mental Health,18-34,F,2023-01-01,147.16,147.16,paid,18
+CLM-0000011,MBR-01505,P006,Cedar Park Family Practice,97110,Physical therapy session,Neurological,18-34,M,2023-01-01,140.27,140.27,paid,47
+CLM-0000002,MBR-01132,P007,Metro Orthopedic Institute,99284,Emergency department visit,Metabolic / Endocrine,35-49,M,2023-01-01,1368.59,1368.59,paid,12
+CLM-0000012,MBR-00324,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Preventive / Screening,35-49,F,2023-01-01,148.75,148.75,paid,16
+CLM-0000004,MBR-01856,P003,Northgate Clinic,36415,Venipuncture / blood draw,Metabolic / Endocrine,65+,F,2023-01-01,24.21,24.21,paid,44
+CLM-0000005,MBR-01653,P002,Lakeside Medical Center,99213,"Office visit, established patient",Mental Health,65+,M,2023-01-01,205.48,205.48,paid,56
+CLM-0000003,MBR-00895,P003,Northgate Clinic,99213,"Office visit, established patient",Digestive,35-49,M,2023-01-01,178.03,178.03,paid,57
+CLM-0000007,MBR-01942,P006,Cedar Park Family Practice,70450,CT head/brain without contrast,Musculoskeletal,35-49,F,2023-01-01,508.03,508.03,paid,56
+CLM-0000008,MBR-01856,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Cardiovascular,18-34,M,2023-01-01,89.62,89.62,paid,40
+CLM-0000009,MBR-00131,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Preventive / Screening,65+,M,2023-01-01,69.85,69.85,paid,25
+CLM-0000010,MBR-00507,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,M,2023-01-01,101.6,101.6,paid,42
+CLM-0000006,MBR-00492,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Mental Health,18-34,M,2023-01-01,257.89,257.89,paid,11
+CLM-0000038,MBR-00389,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Preventive / Screening,65+,M,2023-01-02,220.5,220.5,paid,7
+CLM-0000037,MBR-01923,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Cardiovascular,65+,F,2023-01-02,32.2,32.2,paid,28
+CLM-0000036,MBR-00547,P008,Valley Diagnostic Labs,80053,Comprehensive metabolic panel,Respiratory,35-49,M,2023-01-02,160.12,160.12,paid,37
+CLM-0000035,MBR-00691,P003,Northgate Clinic,99284,Emergency department visit,Metabolic / Endocrine,50-64,F,2023-01-02,1359.54,1359.54,paid,55
+CLM-0000034,MBR-00048,P003,Northgate Clinic,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-02,222.43,222.43,paid,36
+CLM-0000033,MBR-01106,P005,Harborview Urgent Care,99213,"Office visit, established patient",Preventive / Screening,65+,F,2023-01-02,153.09,98.69,partial,44
+CLM-0000032,MBR-01117,P003,Northgate Clinic,99284,Emergency department visit,Digestive,35-49,F,2023-01-02,1696.61,1696.61,paid,15
+CLM-0000030,MBR-00999,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,M,2023-01-02,121.59,121.59,paid,36
+CLM-0000029,MBR-00735,P005,Harborview Urgent Care,93000,Electrocardiogram (ECG),Neurological,50-64,F,2023-01-02,108.58,108.58,paid,57
+CLM-0000028,MBR-01358,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Respiratory,65+,F,2023-01-02,260.49,260.49,paid,10
+CLM-0000027,MBR-01047,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,18-34,M,2023-01-02,167.23,167.23,paid,56
+CLM-0000026,MBR-01328,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Musculoskeletal,65+,M,2023-01-02,19.7,19.7,paid,53
+CLM-0000025,MBR-00963,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Metabolic / Endocrine,18-34,F,2023-01-02,73.86,73.86,paid,33
+CLM-0000031,MBR-00087,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Preventive / Screening,35-49,M,2023-01-02,179.75,179.75,paid,24
+CLM-0000049,MBR-01131,P002,Lakeside Medical Center,99213,"Office visit, established patient",Respiratory,35-49,F,2023-01-03,216.41,216.41,paid,11
+CLM-0000056,MBR-01650,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Preventive / Screening,50-64,F,2023-01-03,115.22,115.22,paid,36
+CLM-0000055,MBR-01780,P008,Valley Diagnostic Labs,45378,"Colonoscopy, diagnostic",Neurological,50-64,M,2023-01-03,1890.62,1890.62,paid,36
+CLM-0000054,MBR-01468,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Respiratory,35-49,F,2023-01-03,294.09,294.09,paid,11
+CLM-0000053,MBR-00844,P002,Lakeside Medical Center,45378,"Colonoscopy, diagnostic",Musculoskeletal,18-34,M,2023-01-03,1715.99,1715.99,paid,11
+CLM-0000052,MBR-00900,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Mental Health,50-64,M,2023-01-03,26.94,26.94,paid,54
+CLM-0000051,MBR-01948,P004,Summit Imaging Center,93000,Electrocardiogram (ECG),Musculoskeletal,50-64,F,2023-01-03,196.27,196.27,paid,24
+CLM-0000050,MBR-01489,P008,Valley Diagnostic Labs,45378,"Colonoscopy, diagnostic",Metabolic / Endocrine,35-49,F,2023-01-03,2135.38,2135.38,paid,58
+CLM-0000048,MBR-00779,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Digestive,35-49,F,2023-01-03,131.18,73.91,partial,15
+CLM-0000044,MBR-01525,P001,Riverside General Hospital,99213,"Office visit, established patient",Cardiovascular,35-49,M,2023-01-03,219.33,219.33,paid,12
+CLM-0000046,MBR-01152,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Musculoskeletal,35-49,F,2023-01-03,261.63,261.63,paid,47
+CLM-0000039,MBR-01694,P005,Harborview Urgent Care,99213,"Office visit, established patient",Mental Health,18-34,F,2023-01-03,120.52,120.52,paid,16
+CLM-0000040,MBR-01630,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Metabolic / Endocrine,35-49,F,2023-01-03,167.75,167.75,paid,49
+CLM-0000041,MBR-00379,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Cardiovascular,50-64,M,2023-01-03,22.92,22.92,paid,7
+CLM-0000047,MBR-01161,P003,Northgate Clinic,99213,"Office visit, established patient",Musculoskeletal,50-64,M,2023-01-03,238.78,238.78,paid,51
+CLM-0000043,MBR-01573,P003,Northgate Clinic,36415,Venipuncture / blood draw,Preventive / Screening,50-64,F,2023-01-03,28.11,28.11,paid,47
+CLM-0000045,MBR-01196,P005,Harborview Urgent Care,99213,"Office visit, established patient",Cardiovascular,35-49,F,2023-01-03,222.35,222.35,paid,48
+CLM-0000042,MBR-00374,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Neurological,35-49,M,2023-01-03,83.14,83.14,paid,16
+CLM-0000078,MBR-00421,P008,Valley Diagnostic Labs,74177,CT abdomen/pelvis with contrast,Respiratory,35-49,F,2023-01-04,1431.22,1431.22,paid,52
+CLM-0000069,MBR-01375,P005,Harborview Urgent Care,74177,CT abdomen/pelvis with contrast,Neurological,65+,M,2023-01-04,2245.52,2245.52,paid,16
+CLM-0000076,MBR-00808,P005,Harborview Urgent Care,97110,Physical therapy session,Neurological,65+,M,2023-01-04,166.71,166.71,paid,21
+CLM-0000075,MBR-00775,P003,Northgate Clinic,99284,Emergency department visit,Mental Health,65+,M,2023-01-04,962.4,962.4,paid,47
+CLM-0000074,MBR-00199,P001,Riverside General Hospital,99213,"Office visit, established patient",Mental Health,65+,M,2023-01-04,217.14,217.14,paid,33
+CLM-0000073,MBR-01661,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Musculoskeletal,35-49,M,2023-01-04,61.71,61.71,paid,43
+CLM-0000072,MBR-01931,P005,Harborview Urgent Care,70553,MRI brain with contrast,Musculoskeletal,50-64,F,2023-01-04,6027.97,6027.97,paid,26
+CLM-0000071,MBR-00990,P003,Northgate Clinic,36415,Venipuncture / blood draw,Respiratory,65+,F,2023-01-04,18.64,18.64,paid,11
+CLM-0000070,MBR-01376,P002,Lakeside Medical Center,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,M,2023-01-04,182.73,182.73,paid,18
+CLM-0000077,MBR-00417,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Respiratory,18-34,F,2023-01-04,271.07,124.09,partial,47
+CLM-0000068,MBR-00397,P003,Northgate Clinic,36415,Venipuncture / blood draw,Musculoskeletal,50-64,F,2023-01-04,32.37,32.37,paid,57
+CLM-0000066,MBR-01928,P003,Northgate Clinic,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,M,2023-01-04,408.56,408.56,paid,10
+CLM-0000067,MBR-01709,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Neurological,50-64,F,2023-01-04,143.78,49.21,partial,47
+CLM-0000058,MBR-00552,P008,Valley Diagnostic Labs,80053,Comprehensive metabolic panel,Cardiovascular,35-49,M,2023-01-04,184.83,184.83,paid,38
+CLM-0000059,MBR-00099,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Musculoskeletal,18-34,M,2023-01-04,63.63,63.63,paid,12
+CLM-0000060,MBR-01648,P004,Summit Imaging Center,90837,"Psychotherapy session, 60 min",Musculoskeletal,50-64,F,2023-01-04,170.43,132.0,partial,11
+CLM-0000057,MBR-01620,P002,Lakeside Medical Center,93000,Electrocardiogram (ECG),Cardiovascular,65+,M,2023-01-04,78.02,34.21,partial,34
+CLM-0000062,MBR-00975,P003,Northgate Clinic,27447,Total knee arthroplasty,Preventive / Screening,35-49,M,2023-01-04,20173.73,20173.73,paid,56
+CLM-0000063,MBR-01351,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,M,2023-01-04,76.92,76.92,paid,55
+CLM-0000064,MBR-01439,P008,Valley Diagnostic Labs,93000,Electrocardiogram (ECG),Preventive / Screening,50-64,F,2023-01-04,92.46,92.46,paid,23
+CLM-0000065,MBR-01949,P003,Northgate Clinic,45378,"Colonoscopy, diagnostic",Digestive,50-64,F,2023-01-04,3076.12,3076.12,paid,22
+CLM-0000061,MBR-00872,P001,Riverside General Hospital,99213,"Office visit, established patient",Neurological,65+,F,2023-01-04,274.62,274.62,paid,36
+CLM-0000090,MBR-01954,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Mental Health,65+,F,2023-01-05,220.14,220.14,paid,16
+CLM-0000097,MBR-01745,P001,Riverside General Hospital,99284,Emergency department visit,Preventive / Screening,35-49,M,2023-01-05,1667.25,1667.25,paid,49
+CLM-0000096,MBR-01711,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Musculoskeletal,35-49,F,2023-01-05,171.52,63.46,partial,54
+CLM-0000095,MBR-01603,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Preventive / Screening,65+,F,2023-01-05,83.73,83.73,paid,16
+CLM-0000094,MBR-01199,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Mental Health,50-64,M,2023-01-05,20.02,20.02,paid,36
+CLM-0000093,MBR-00896,P005,Harborview Urgent Care,70553,MRI brain with contrast,Metabolic / Endocrine,35-49,M,2023-01-05,2490.15,2490.15,paid,26
+CLM-0000092,MBR-00803,P005,Harborview Urgent Care,90837,"Psychotherapy session, 60 min",Musculoskeletal,65+,M,2023-01-05,131.02,131.02,paid,47
+CLM-0000091,MBR-01818,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Metabolic / Endocrine,65+,M,2023-01-05,20.48,20.48,paid,11
+CLM-0000088,MBR-01515,P005,Harborview Urgent Care,70553,MRI brain with contrast,Digestive,18-34,M,2023-01-05,1226.4,1226.4,paid,46
+CLM-0000089,MBR-00292,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Cardiovascular,18-34,F,2023-01-05,32.1,12.59,partial,20
+CLM-0000087,MBR-01668,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Musculoskeletal,35-49,M,2023-01-05,159.42,159.42,paid,52
+CLM-0000086,MBR-00388,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Metabolic / Endocrine,18-34,F,2023-01-05,35.38,35.38,paid,57
+CLM-0000085,MBR-01186,P008,Valley Diagnostic Labs,70553,MRI brain with contrast,Neurological,18-34,F,2023-01-05,5241.16,5241.16,paid,46
+CLM-0000084,MBR-01915,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Mental Health,65+,M,2023-01-05,26.34,26.34,paid,43
+CLM-0000083,MBR-01814,P005,Harborview Urgent Care,99213,"Office visit, established patient",Neurological,35-49,F,2023-01-05,172.73,0.0,denied,0
+CLM-0000082,MBR-00072,P008,Valley Diagnostic Labs,70553,MRI brain with contrast,Respiratory,35-49,F,2023-01-05,3447.35,3447.35,paid,38
+CLM-0000081,MBR-01087,P001,Riverside General Hospital,99213,"Office visit, established patient",Cardiovascular,35-49,F,2023-01-05,215.82,215.82,paid,50
+CLM-0000080,MBR-01377,P005,Harborview Urgent Care,99213,"Office visit, established patient",Digestive,18-34,M,2023-01-05,117.18,117.18,paid,34
+CLM-0000079,MBR-01723,P007,Metro Orthopedic Institute,27447,Total knee arthroplasty,Preventive / Screening,50-64,M,2023-01-05,25738.85,25738.85,paid,9
+CLM-0000111,MBR-00595,P003,Northgate Clinic,99213,"Office visit, established patient",Cardiovascular,50-64,M,2023-01-06,155.65,155.65,paid,54
+CLM-0000112,MBR-01115,P008,Valley Diagnostic Labs,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,18-34,M,2023-01-06,245.61,245.61,paid,32
+CLM-0000113,MBR-00919,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Preventive / Screening,35-49,F,2023-01-06,26.2,26.2,paid,9
+CLM-0000114,MBR-00988,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Preventive / Screening,50-64,F,2023-01-06,151.62,151.62,paid,53
+CLM-0000109,MBR-00465,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Musculoskeletal,35-49,F,2023-01-06,136.36,136.36,paid,22
+CLM-0000116,MBR-00448,P001,Riverside General Hospital,99213,"Office visit, established patient",Digestive,18-34,F,2023-01-06,175.99,175.99,paid,57
+CLM-0000117,MBR-01175,P001,Riverside General Hospital,99284,Emergency department visit,Neurological,18-34,F,2023-01-06,2126.33,2126.33,paid,41
+CLM-0000110,MBR-01992,P004,Summit Imaging Center,97110,Physical therapy session,Neurological,50-64,F,2023-01-06,123.95,123.95,paid,8
+CLM-0000115,MBR-01048,P001,Riverside General Hospital,99213,"Office visit, established patient",Digestive,18-34,M,2023-01-06,235.89,235.89,paid,10
+CLM-0000118,MBR-00766,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Respiratory,18-34,M,2023-01-06,147.41,147.41,paid,52
+CLM-0000106,MBR-01170,P007,Metro Orthopedic Institute,97110,Physical therapy session,Digestive,35-49,M,2023-01-06,89.51,89.51,paid,28
+CLM-0000107,MBR-00032,P004,Summit Imaging Center,45378,"Colonoscopy, diagnostic",Respiratory,18-34,M,2023-01-06,2826.92,2826.92,paid,47
+CLM-0000105,MBR-01452,P008,Valley Diagnostic Labs,80053,Comprehensive metabolic panel,Mental Health,65+,F,2023-01-06,91.54,91.54,paid,45
+CLM-0000104,MBR-00299,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Respiratory,50-64,F,2023-01-06,120.57,120.57,paid,45
+CLM-0000103,MBR-00197,P001,Riverside General Hospital,99284,Emergency department visit,Neurological,18-34,M,2023-01-06,1534.68,1534.68,paid,47
+CLM-0000102,MBR-01815,P004,Summit Imaging Center,99213,"Office visit, established patient",Digestive,35-49,F,2023-01-06,218.29,218.29,paid,40
+CLM-0000101,MBR-01875,P003,Northgate Clinic,97110,Physical therapy session,Musculoskeletal,65+,M,2023-01-06,72.57,72.57,paid,30
+CLM-0000100,MBR-01359,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Respiratory,50-64,M,2023-01-06,288.53,288.53,paid,56
+CLM-0000099,MBR-00737,P005,Harborview Urgent Care,45378,"Colonoscopy, diagnostic",Mental Health,35-49,F,2023-01-06,1567.0,1567.0,paid,38
+CLM-0000098,MBR-00444,P005,Harborview Urgent Care,99213,"Office visit, established patient",Preventive / Screening,35-49,F,2023-01-06,157.42,157.42,paid,57
+CLM-0000108,MBR-01814,P006,Cedar Park Family Practice,97110,Physical therapy session,Musculoskeletal,18-34,M,2023-01-06,95.28,56.51,partial,51
+CLM-0000137,MBR-00344,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Respiratory,18-34,M,2023-01-07,2459.67,2459.67,paid,50
+CLM-0000134,MBR-00254,P006,Cedar Park Family Practice,97110,Physical therapy session,Digestive,65+,M,2023-01-07,128.54,128.54,paid,42
+CLM-0000135,MBR-00853,P004,Summit Imaging Center,93000,Electrocardiogram (ECG),Respiratory,50-64,M,2023-01-07,109.83,109.83,paid,17
+CLM-0000136,MBR-01574,P002,Lakeside Medical Center,74177,CT abdomen/pelvis with contrast,Preventive / Screening,35-49,M,2023-01-07,1902.01,0.0,denied,0
+CLM-0000138,MBR-01975,P008,Valley Diagnostic Labs,97110,Physical therapy session,Mental Health,35-49,F,2023-01-07,166.47,166.47,paid,12
+CLM-0000133,MBR-01316,P001,Riverside General Hospital,36415,Venipuncture / blood draw,Preventive / Screening,50-64,F,2023-01-07,47.27,47.27,paid,52
+CLM-0000140,MBR-01984,P002,Lakeside Medical Center,99284,Emergency department visit,Mental Health,35-49,M,2023-01-07,815.0,815.0,paid,33
+CLM-0000141,MBR-00538,P004,Summit Imaging Center,99213,"Office visit, established patient",Preventive / Screening,18-34,M,2023-01-07,315.61,315.61,paid,46
+CLM-0000142,MBR-01662,P005,Harborview Urgent Care,36415,Venipuncture / blood draw,Respiratory,18-34,M,2023-01-07,27.68,27.68,paid,27
+CLM-0000143,MBR-00820,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Respiratory,18-34,F,2023-01-07,145.74,145.74,paid,25
+CLM-0000139,MBR-01556,P005,Harborview Urgent Care,93000,Electrocardiogram (ECG),Mental Health,18-34,M,2023-01-07,200.99,200.99,paid,44
+CLM-0000132,MBR-00169,P007,Metro Orthopedic Institute,90837,"Psychotherapy session, 60 min",Cardiovascular,65+,F,2023-01-07,203.46,203.46,paid,35
+CLM-0000130,MBR-00395,P001,Riverside General Hospital,93000,Electrocardiogram (ECG),Preventive / Screening,65+,M,2023-01-07,131.47,131.47,paid,10
+CLM-0000119,MBR-00767,P002,Lakeside Medical Center,97110,Physical therapy session,Metabolic / Endocrine,35-49,M,2023-01-07,111.92,111.92,paid,17
+CLM-0000129,MBR-00886,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Metabolic / Endocrine,18-34,M,2023-01-07,26.18,26.18,paid,53
+CLM-0000128,MBR-01307,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Musculoskeletal,18-34,M,2023-01-07,156.83,156.83,paid,22
+CLM-0000127,MBR-00909,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Digestive,50-64,F,2023-01-07,25.2,25.2,paid,31
+CLM-0000126,MBR-00760,P002,Lakeside Medical Center,99284,Emergency department visit,Mental Health,35-49,M,2023-01-07,1305.3,1035.32,partial,7
+CLM-0000125,MBR-00433,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Mental Health,65+,F,2023-01-07,85.55,85.55,paid,38
+CLM-0000124,MBR-01679,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Metabolic / Endocrine,18-34,F,2023-01-07,27.87,27.87,paid,38
+CLM-0000123,MBR-00922,P005,Harborview Urgent Care,99284,Emergency department visit,Cardiovascular,50-64,F,2023-01-07,645.15,645.15,paid,41
+CLM-0000122,MBR-01172,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Digestive,35-49,M,2023-01-07,23.66,23.66,paid,42
+CLM-0000121,MBR-00994,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Respiratory,65+,M,2023-01-07,218.24,218.24,paid,21
+CLM-0000120,MBR-01484,P001,Riverside General Hospital,45378,"Colonoscopy, diagnostic",Neurological,65+,M,2023-01-07,2100.3,2100.3,paid,7
+CLM-0000131,MBR-01995,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Mental Health,18-34,M,2023-01-07,257.12,257.12,paid,21
+CLM-0000158,MBR-01361,P003,Northgate Clinic,99213,"Office visit, established patient",Cardiovascular,50-64,F,2023-01-08,362.16,362.16,paid,44
+CLM-0000159,MBR-01852,P004,Summit Imaging Center,97110,Physical therapy session,Musculoskeletal,65+,M,2023-01-08,126.64,126.64,paid,29
+CLM-0000160,MBR-01480,P003,Northgate Clinic,36415,Venipuncture / blood draw,Metabolic / Endocrine,35-49,F,2023-01-08,28.55,28.55,paid,29
+CLM-0000161,MBR-01913,P001,Riverside General Hospital,99284,Emergency department visit,Preventive / Screening,35-49,M,2023-01-08,2046.43,2046.43,paid,34
+CLM-0000151,MBR-01251,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Neurological,65+,M,2023-01-08,108.9,108.9,paid,50
+CLM-0000163,MBR-01698,P004,Summit Imaging Center,99213,"Office visit, established patient",Preventive / Screening,35-49,F,2023-01-08,104.82,104.82,paid,45
+CLM-0000164,MBR-01149,P002,Lakeside Medical Center,97110,Physical therapy session,Neurological,18-34,F,2023-01-08,102.52,102.52,paid,27
+CLM-0000165,MBR-00199,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Neurological,50-64,M,2023-01-08,25.55,25.55,paid,26
+CLM-0000166,MBR-00862,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Musculoskeletal,18-34,F,2023-01-08,126.56,126.56,paid,9
+CLM-0000157,MBR-01774,P008,Valley Diagnostic Labs,45378,"Colonoscopy, diagnostic",Neurological,50-64,M,2023-01-08,1045.88,1045.88,paid,51
+CLM-0000162,MBR-01197,P004,Summit Imaging Center,70450,CT head/brain without contrast,Musculoskeletal,50-64,M,2023-01-08,1361.04,0.0,denied,0
+CLM-0000156,MBR-00862,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Digestive,50-64,F,2023-01-08,346.87,346.87,paid,40
+CLM-0000150,MBR-01715,P007,Metro Orthopedic Institute,97110,Physical therapy session,Metabolic / Endocrine,65+,F,2023-01-08,98.92,98.92,paid,9
+CLM-0000154,MBR-00346,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Musculoskeletal,18-34,M,2023-01-08,39.75,12.23,partial,55
+CLM-0000153,MBR-01938,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Digestive,35-49,F,2023-01-08,25.16,25.16,paid,34
+CLM-0000152,MBR-00230,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Cardiovascular,18-34,M,2023-01-08,21.13,21.13,paid,21
+CLM-0000167,MBR-00443,P002,Lakeside Medical Center,99213,"Office visit, established patient",Mental Health,65+,M,2023-01-08,285.8,285.8,paid,17
+CLM-0000149,MBR-00746,P002,Lakeside Medical Center,97110,Physical therapy session,Musculoskeletal,18-34,F,2023-01-08,85.12,85.12,paid,34
+CLM-0000148,MBR-00904,P003,Northgate Clinic,36415,Venipuncture / blood draw,Musculoskeletal,65+,F,2023-01-08,20.72,20.72,paid,57
+CLM-0000147,MBR-00236,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Neurological,65+,M,2023-01-08,131.9,131.9,paid,35
+CLM-0000146,MBR-01359,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Mental Health,18-34,M,2023-01-08,31.39,31.39,paid,51
+CLM-0000145,MBR-00546,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Respiratory,35-49,F,2023-01-08,307.98,307.98,paid,57
+CLM-0000144,MBR-01802,P007,Metro Orthopedic Institute,99284,Emergency department visit,Digestive,65+,M,2023-01-08,1175.14,1175.14,paid,34
+CLM-0000155,MBR-00152,P006,Cedar Park Family Practice,93000,Electrocardiogram (ECG),Metabolic / Endocrine,65+,F,2023-01-08,218.36,218.36,paid,44
+CLM-0000184,MBR-00555,P001,Riverside General Hospital,99213,"Office visit, established patient",Mental Health,50-64,F,2023-01-09,171.85,171.85,paid,44
+CLM-0000185,MBR-00211,P005,Harborview Urgent Care,99284,Emergency department visit,Neurological,50-64,F,2023-01-09,1312.76,1312.76,paid,19
+CLM-0000182,MBR-01038,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Digestive,35-49,F,2023-01-09,42.08,42.08,paid,26
+CLM-0000186,MBR-01168,P005,Harborview Urgent Care,97110,Physical therapy session,Metabolic / Endocrine,50-64,M,2023-01-09,139.44,139.44,paid,49
+CLM-0000181,MBR-01171,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Preventive / Screening,18-34,F,2023-01-09,26.84,0.0,denied,0
+CLM-0000188,MBR-01882,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Neurological,18-34,M,2023-01-09,81.34,81.34,paid,57
+CLM-0000189,MBR-00577,P007,Metro Orthopedic Institute,97110,Physical therapy session,Respiratory,50-64,F,2023-01-09,140.9,140.9,paid,46
+CLM-0000190,MBR-00452,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Musculoskeletal,18-34,F,2023-01-09,194.62,194.62,paid,12
+CLM-0000191,MBR-00214,P003,Northgate Clinic,99284,Emergency department visit,Digestive,18-34,F,2023-01-09,1708.44,1708.44,paid,11
+CLM-0000187,MBR-00812,P001,Riverside General Hospital,36415,Venipuncture / blood draw,Digestive,50-64,F,2023-01-09,27.44,27.44,paid,33
+CLM-0000180,MBR-00955,P002,Lakeside Medical Center,70450,CT head/brain without contrast,Metabolic / Endocrine,65+,F,2023-01-09,668.59,668.59,paid,44
+CLM-0000183,MBR-00013,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Respiratory,65+,M,2023-01-09,72.69,72.69,paid,49
+CLM-0000178,MBR-00662,P005,Harborview Urgent Care,99284,Emergency department visit,Musculoskeletal,35-49,F,2023-01-09,1026.94,0.0,denied,0
+CLM-0000168,MBR-00902,P002,Lakeside Medical Center,70450,CT head/brain without contrast,Mental Health,50-64,F,2023-01-09,1760.61,1760.61,paid,14
+CLM-0000169,MBR-00992,P005,Harborview Urgent Care,99284,Emergency department visit,Musculoskeletal,35-49,F,2023-01-09,1281.89,1281.89,paid,53
+CLM-0000170,MBR-00535,P001,Riverside General Hospital,90837,"Psychotherapy session, 60 min",Mental Health,50-64,M,2023-01-09,195.99,195.99,paid,36
+CLM-0000171,MBR-00760,P002,Lakeside Medical Center,70450,CT head/brain without contrast,Preventive / Screening,35-49,M,2023-01-09,1059.81,1059.81,paid,21
+CLM-0000172,MBR-01471,P004,Summit Imaging Center,74177,CT abdomen/pelvis with contrast,Preventive / Screening,50-64,F,2023-01-09,2087.19,0.0,denied,0
+CLM-0000179,MBR-01727,P006,Cedar Park Family Practice,80053,Comprehensive metabolic panel,Musculoskeletal,50-64,M,2023-01-09,184.36,184.36,paid,59
+CLM-0000174,MBR-00112,P001,Riverside General Hospital,74177,CT abdomen/pelvis with contrast,Respiratory,50-64,F,2023-01-09,1086.75,1086.75,paid,26
+CLM-0000175,MBR-00670,P005,Harborview Urgent Care,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,50-64,M,2023-01-09,207.33,207.33,paid,46
+CLM-0000173,MBR-00173,P008,Valley Diagnostic Labs,99284,Emergency department visit,Preventive / Screening,18-34,F,2023-01-09,2129.84,2129.84,paid,51
+CLM-0000176,MBR-01991,P005,Harborview Urgent Care,99213,"Office visit, established patient",Respiratory,35-49,F,2023-01-09,202.44,202.44,paid,39
+CLM-0000177,MBR-01582,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Metabolic / Endocrine,35-49,M,2023-01-09,85.9,85.9,paid,47
+CLM-0000211,MBR-00823,P008,Valley Diagnostic Labs,93000,Electrocardiogram (ECG),Neurological,18-34,F,2023-01-10,144.17,87.38,partial,14
+CLM-0000210,MBR-01943,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Cardiovascular,18-34,F,2023-01-10,195.91,195.91,paid,42
+CLM-0000209,MBR-01925,P002,Lakeside Medical Center,90837,"Psychotherapy session, 60 min",Respiratory,65+,M,2023-01-10,65.09,65.09,paid,46
+CLM-0000208,MBR-00380,P003,Northgate Clinic,99284,Emergency department visit,Metabolic / Endocrine,35-49,F,2023-01-10,2516.36,2516.36,paid,36
+CLM-0000207,MBR-00020,P005,Harborview Urgent Care,90837,"Psychotherapy session, 60 min",Cardiovascular,35-49,M,2023-01-10,105.59,105.59,paid,59
+CLM-0000206,MBR-01672,P002,Lakeside Medical Center,93000,Electrocardiogram (ECG),Neurological,18-34,F,2023-01-10,125.68,125.68,paid,23
+CLM-0000205,MBR-00133,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Respiratory,50-64,F,2023-01-10,135.23,135.23,paid,52
+CLM-0000204,MBR-01269,P008,Valley Diagnostic Labs,45378,"Colonoscopy, diagnostic",Mental Health,50-64,F,2023-01-10,1287.76,469.97,partial,21
+CLM-0000203,MBR-00632,P005,Harborview Urgent Care,70450,CT head/brain without contrast,Mental Health,35-49,M,2023-01-10,1411.81,1411.81,paid,26
+CLM-0000202,MBR-00574,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Respiratory,18-34,M,2023-01-10,77.95,77.95,paid,29
+CLM-0000193,MBR-00034,P006,Cedar Park Family Practice,45378,"Colonoscopy, diagnostic",Preventive / Screening,50-64,F,2023-01-10,1147.36,1147.36,paid,36
+CLM-0000200,MBR-01067,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Neurological,18-34,F,2023-01-10,158.78,158.78,paid,10
+CLM-0000199,MBR-00884,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Preventive / Screening,18-34,F,2023-01-10,106.6,0.0,denied,0
+CLM-0000198,MBR-00419,P003,Northgate Clinic,93000,Electrocardiogram (ECG),Cardiovascular,35-49,M,2023-01-10,234.4,234.4,paid,31
+CLM-0000197,MBR-00541,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-10,239.64,239.64,paid,59
+CLM-0000196,MBR-00008,P001,Riverside General Hospital,99213,"Office visit, established patient",Mental Health,35-49,F,2023-01-10,269.11,183.48,partial,28
+CLM-0000195,MBR-01197,P002,Lakeside Medical Center,93000,Electrocardiogram (ECG),Mental Health,18-34,F,2023-01-10,124.52,124.52,paid,17
+CLM-0000194,MBR-00982,P003,Northgate Clinic,74177,CT abdomen/pelvis with contrast,Preventive / Screening,35-49,F,2023-01-10,2894.21,2894.21,paid,13
+CLM-0000201,MBR-00902,P006,Cedar Park Family Practice,70450,CT head/brain without contrast,Neurological,50-64,F,2023-01-10,889.14,889.14,paid,41
+CLM-0000192,MBR-01991,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Preventive / Screening,18-34,F,2023-01-10,278.54,278.54,paid,45
+CLM-0000221,MBR-00836,P008,Valley Diagnostic Labs,99284,Emergency department visit,Preventive / Screening,35-49,M,2023-01-11,1545.22,1545.22,paid,8
+CLM-0000222,MBR-00231,P005,Harborview Urgent Care,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,18-34,F,2023-01-11,137.47,137.47,paid,26
+CLM-0000220,MBR-00455,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Metabolic / Endocrine,65+,F,2023-01-11,181.28,181.28,paid,11
+CLM-0000224,MBR-01755,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Cardiovascular,35-49,F,2023-01-11,74.45,74.45,paid,36
+CLM-0000226,MBR-00573,P003,Northgate Clinic,99213,"Office visit, established patient",Cardiovascular,50-64,F,2023-01-11,353.91,353.91,paid,28
+CLM-0000223,MBR-00222,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Neurological,35-49,F,2023-01-11,91.9,91.9,paid,8
+CLM-0000219,MBR-00861,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Musculoskeletal,50-64,M,2023-01-11,26.83,26.83,paid,57
+CLM-0000225,MBR-01499,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Neurological,18-34,M,2023-01-11,92.92,92.92,paid,57
+CLM-0000217,MBR-00156,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Respiratory,35-49,M,2023-01-11,211.93,211.93,paid,30
+CLM-0000216,MBR-00970,P005,Harborview Urgent Care,99213,"Office visit, established patient",Metabolic / Endocrine,50-64,M,2023-01-11,322.58,322.58,paid,48
+CLM-0000215,MBR-01995,P005,Harborview Urgent Care,93000,Electrocardiogram (ECG),Preventive / Screening,35-49,M,2023-01-11,124.74,124.74,paid,37
+CLM-0000214,MBR-01749,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Musculoskeletal,18-34,F,2023-01-11,23.68,23.68,paid,45
+CLM-0000213,MBR-01237,P007,Metro Orthopedic Institute,93000,Electrocardiogram (ECG),Mental Health,18-34,F,2023-01-11,153.42,153.42,paid,40
+CLM-0000218,MBR-00451,P001,Riverside General Hospital,99284,Emergency department visit,Metabolic / Endocrine,35-49,M,2023-01-11,1100.03,1100.03,paid,47
+CLM-0000212,MBR-00594,P008,Valley Diagnostic Labs,97110,Physical therapy session,Preventive / Screening,35-49,F,2023-01-11,61.68,25.57,partial,53
+CLM-0000244,MBR-00713,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Mental Health,18-34,F,2023-01-12,77.28,77.28,paid,47
+CLM-0000243,MBR-01372,P003,Northgate Clinic,70450,CT head/brain without contrast,Neurological,18-34,F,2023-01-12,557.85,557.85,paid,23
+CLM-0000242,MBR-01776,P008,Valley Diagnostic Labs,97110,Physical therapy session,Digestive,35-49,F,2023-01-12,78.65,78.65,paid,47
+CLM-0000241,MBR-00872,P004,Summit Imaging Center,93000,Electrocardiogram (ECG),Preventive / Screening,65+,M,2023-01-12,137.03,137.03,paid,26
+CLM-0000240,MBR-00393,P002,Lakeside Medical Center,99213,"Office visit, established patient",Metabolic / Endocrine,65+,F,2023-01-12,93.53,93.53,paid,59
+CLM-0000239,MBR-01183,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Cardiovascular,35-49,F,2023-01-12,266.8,266.8,paid,45
+CLM-0000238,MBR-01460,P007,Metro Orthopedic Institute,99284,Emergency department visit,Respiratory,18-34,F,2023-01-12,1192.11,1192.11,paid,53
+CLM-0000237,MBR-01025,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Mental Health,35-49,M,2023-01-12,16.97,16.97,paid,45
+CLM-0000236,MBR-01267,P001,Riverside General Hospital,36415,Venipuncture / blood draw,Respiratory,35-49,M,2023-01-12,35.4,35.4,paid,49
+CLM-0000228,MBR-00820,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Mental Health,35-49,F,2023-01-12,71.24,71.24,paid,50
+CLM-0000234,MBR-00651,P005,Harborview Urgent Care,90837,"Psychotherapy session, 60 min",Musculoskeletal,65+,M,2023-01-12,136.36,136.36,paid,15
+CLM-0000233,MBR-01133,P005,Harborview Urgent Care,97110,Physical therapy session,Musculoskeletal,35-49,F,2023-01-12,190.07,0.0,denied,0
+CLM-0000232,MBR-00300,P001,Riverside General Hospital,74177,CT abdomen/pelvis with contrast,Respiratory,50-64,M,2023-01-12,1852.02,1852.02,paid,10
+CLM-0000231,MBR-00107,P003,Northgate Clinic,97110,Physical therapy session,Mental Health,18-34,F,2023-01-12,145.8,145.8,paid,37
+CLM-0000230,MBR-00198,P006,Cedar Park Family Practice,45378,"Colonoscopy, diagnostic",Musculoskeletal,35-49,F,2023-01-12,1592.9,1592.9,paid,34
+CLM-0000229,MBR-01086,P003,Northgate Clinic,99213,"Office visit, established patient",Mental Health,50-64,M,2023-01-12,234.42,234.42,paid,10
+CLM-0000227,MBR-00924,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Neurological,65+,F,2023-01-12,1901.99,1901.99,paid,41
+CLM-0000235,MBR-01839,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Neurological,35-49,F,2023-01-12,75.01,75.01,paid,27
+CLM-0000256,MBR-00917,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,M,2023-01-13,151.78,0.0,denied,0
+CLM-0000257,MBR-01939,P007,Metro Orthopedic Institute,99284,Emergency department visit,Preventive / Screening,50-64,F,2023-01-13,1954.71,1954.71,paid,8
+CLM-0000258,MBR-01035,P003,Northgate Clinic,99213,"Office visit, established patient",Neurological,18-34,M,2023-01-13,172.45,172.45,paid,22
+CLM-0000259,MBR-00113,P003,Northgate Clinic,45378,"Colonoscopy, diagnostic",Mental Health,35-49,M,2023-01-13,1497.23,1497.23,paid,57
+CLM-0000263,MBR-00919,P003,Northgate Clinic,93000,Electrocardiogram (ECG),Digestive,65+,F,2023-01-13,136.08,136.08,paid,22
+CLM-0000261,MBR-01485,P007,Metro Orthopedic Institute,45378,"Colonoscopy, diagnostic",Mental Health,18-34,F,2023-01-13,1643.02,0.0,denied,0
+CLM-0000262,MBR-00317,P002,Lakeside Medical Center,70450,CT head/brain without contrast,Neurological,65+,F,2023-01-13,1520.43,1520.43,paid,54
+CLM-0000264,MBR-01187,P007,Metro Orthopedic Institute,70553,MRI brain with contrast,Cardiovascular,35-49,F,2023-01-13,4218.48,4218.48,paid,40
+CLM-0000260,MBR-00637,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Digestive,65+,F,2023-01-13,144.88,144.88,paid,39
+CLM-0000255,MBR-01942,P002,Lakeside Medical Center,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,M,2023-01-13,139.08,139.08,paid,10
+CLM-0000253,MBR-01493,P003,Northgate Clinic,36415,Venipuncture / blood draw,Metabolic / Endocrine,65+,M,2023-01-13,23.49,23.49,paid,47
+CLM-0000252,MBR-01751,P003,Northgate Clinic,45378,"Colonoscopy, diagnostic",Respiratory,35-49,F,2023-01-13,3323.45,3323.45,paid,48
+CLM-0000251,MBR-01183,P006,Cedar Park Family Practice,97110,Physical therapy session,Metabolic / Endocrine,65+,M,2023-01-13,131.77,131.77,paid,11
+CLM-0000250,MBR-01078,P005,Harborview Urgent Care,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,65+,M,2023-01-13,120.97,120.97,paid,31
+CLM-0000249,MBR-01825,P004,Summit Imaging Center,97110,Physical therapy session,Preventive / Screening,18-34,M,2023-01-13,106.39,106.39,paid,43
+CLM-0000248,MBR-00239,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Musculoskeletal,50-64,M,2023-01-13,183.68,183.68,paid,43
+CLM-0000247,MBR-01659,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Digestive,50-64,F,2023-01-13,36.93,36.93,paid,28
+CLM-0000246,MBR-01482,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Preventive / Screening,35-49,F,2023-01-13,86.09,86.09,paid,25
+CLM-0000254,MBR-01038,P003,Northgate Clinic,99213,"Office visit, established patient",Preventive / Screening,50-64,M,2023-01-13,164.24,164.24,paid,8
+CLM-0000245,MBR-00315,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Neurological,35-49,M,2023-01-13,189.07,78.04,partial,57
+CLM-0000273,MBR-00793,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Digestive,35-49,F,2023-01-14,58.54,58.54,paid,21
+CLM-0000278,MBR-01768,P003,Northgate Clinic,99284,Emergency department visit,Respiratory,50-64,F,2023-01-14,2822.92,2822.92,paid,46
+CLM-0000277,MBR-01996,P006,Cedar Park Family Practice,99284,Emergency department visit,Preventive / Screening,18-34,M,2023-01-14,1444.55,1444.55,paid,18
+CLM-0000276,MBR-01289,P003,Northgate Clinic,70553,MRI brain with contrast,Digestive,18-34,F,2023-01-14,3144.84,3144.84,paid,55
+CLM-0000275,MBR-01336,P003,Northgate Clinic,99213,"Office visit, established patient",Preventive / Screening,35-49,F,2023-01-14,288.33,288.33,paid,33
+CLM-0000274,MBR-01522,P007,Metro Orthopedic Institute,93000,Electrocardiogram (ECG),Respiratory,18-34,F,2023-01-14,124.05,124.05,paid,17
+CLM-0000272,MBR-00264,P005,Harborview Urgent Care,93000,Electrocardiogram (ECG),Mental Health,18-34,F,2023-01-14,140.79,140.79,paid,12
+CLM-0000270,MBR-00947,P001,Riverside General Hospital,99284,Emergency department visit,Metabolic / Endocrine,18-34,F,2023-01-14,903.67,903.67,paid,56
+CLM-0000269,MBR-01726,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Neurological,18-34,F,2023-01-14,134.39,134.39,paid,41
+CLM-0000268,MBR-00169,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,35-49,M,2023-01-14,191.12,191.12,paid,23
+CLM-0000267,MBR-01092,P005,Harborview Urgent Care,99213,"Office visit, established patient",Preventive / Screening,50-64,F,2023-01-14,501.78,501.78,paid,25
+CLM-0000266,MBR-01238,P007,Metro Orthopedic Institute,93000,Electrocardiogram (ECG),Respiratory,65+,M,2023-01-14,67.16,67.16,paid,34
+CLM-0000265,MBR-00734,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Preventive / Screening,35-49,M,2023-01-14,85.73,85.73,paid,23
+CLM-0000271,MBR-00270,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Musculoskeletal,35-49,M,2023-01-14,1251.35,1251.35,paid,48
+CLM-0000294,MBR-01593,P008,Valley Diagnostic Labs,70450,CT head/brain without contrast,Metabolic / Endocrine,65+,M,2023-01-15,596.23,596.23,paid,51
+CLM-0000293,MBR-01284,P002,Lakeside Medical Center,74177,CT abdomen/pelvis with contrast,Cardiovascular,18-34,M,2023-01-15,1790.08,0.0,denied,0
+CLM-0000292,MBR-01121,P002,Lakeside Medical Center,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-15,98.67,98.67,paid,50
+CLM-0000291,MBR-01352,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Respiratory,50-64,M,2023-01-15,210.28,210.28,paid,24
+CLM-0000290,MBR-00879,P004,Summit Imaging Center,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,18-34,M,2023-01-15,111.6,111.6,paid,27
+CLM-0000289,MBR-00072,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,F,2023-01-15,155.77,155.77,paid,54
+CLM-0000288,MBR-01698,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Cardiovascular,65+,M,2023-01-15,198.44,198.44,paid,49
+CLM-0000287,MBR-00633,P001,Riverside General Hospital,70553,MRI brain with contrast,Cardiovascular,65+,M,2023-01-15,1841.58,1841.58,paid,55
+CLM-0000285,MBR-01313,P003,Northgate Clinic,36415,Venipuncture / blood draw,Musculoskeletal,35-49,M,2023-01-15,36.17,36.17,paid,8
+CLM-0000284,MBR-01254,P001,Riverside General Hospital,99213,"Office visit, established patient",Digestive,50-64,M,2023-01-15,387.11,387.11,paid,48
+CLM-0000283,MBR-01702,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Respiratory,65+,F,2023-01-15,180.91,0.0,denied,0
+CLM-0000282,MBR-01328,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Respiratory,50-64,F,2023-01-15,189.58,189.58,paid,29
+CLM-0000281,MBR-01036,P006,Cedar Park Family Practice,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,M,2023-01-15,101.75,101.75,paid,51
+CLM-0000280,MBR-01484,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Digestive,50-64,F,2023-01-15,60.09,60.09,paid,7
+CLM-0000279,MBR-00238,P001,Riverside General Hospital,99213,"Office visit, established patient",Musculoskeletal,50-64,M,2023-01-15,229.9,229.9,paid,7
+CLM-0000286,MBR-01017,P002,Lakeside Medical Center,99213,"Office visit, established patient",Respiratory,35-49,M,2023-01-15,174.74,174.74,paid,58
+CLM-0000306,MBR-01925,P001,Riverside General Hospital,74177,CT abdomen/pelvis with contrast,Preventive / Screening,18-34,F,2023-01-16,2483.49,1729.73,partial,43
+CLM-0000307,MBR-01911,P003,Northgate Clinic,97110,Physical therapy session,Musculoskeletal,35-49,F,2023-01-16,151.84,151.84,paid,18
+CLM-0000308,MBR-01398,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Respiratory,18-34,F,2023-01-16,276.99,276.99,paid,51
+CLM-0000309,MBR-01831,P005,Harborview Urgent Care,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-16,118.11,118.11,paid,34
+CLM-0000313,MBR-00794,P003,Northgate Clinic,99213,"Office visit, established patient",Preventive / Screening,35-49,M,2023-01-16,356.66,356.66,paid,22
+CLM-0000311,MBR-01700,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Musculoskeletal,65+,M,2023-01-16,65.38,65.38,paid,43
+CLM-0000312,MBR-00685,P003,Northgate Clinic,99213,"Office visit, established patient",Metabolic / Endocrine,35-49,F,2023-01-16,226.45,226.45,paid,38
+CLM-0000310,MBR-00676,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Cardiovascular,50-64,M,2023-01-16,24.95,24.95,paid,30
+CLM-0000305,MBR-01121,P004,Summit Imaging Center,74177,CT abdomen/pelvis with contrast,Mental Health,35-49,F,2023-01-16,2319.98,2319.98,paid,25
+CLM-0000298,MBR-00959,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Neurological,50-64,M,2023-01-16,90.47,90.47,paid,56
+CLM-0000303,MBR-01668,P005,Harborview Urgent Care,97110,Physical therapy session,Mental Health,65+,M,2023-01-16,163.32,163.32,paid,28
+CLM-0000302,MBR-01115,P003,Northgate Clinic,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-16,239.49,239.49,paid,20
+CLM-0000301,MBR-01411,P008,Valley Diagnostic Labs,27447,Total knee arthroplasty,Neurological,18-34,M,2023-01-16,34580.7,34580.7,paid,27
+CLM-0000300,MBR-01712,P002,Lakeside Medical Center,99213,"Office visit, established patient",Mental Health,35-49,F,2023-01-16,114.55,0.0,denied,0
+CLM-0000299,MBR-00525,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Musculoskeletal,65+,M,2023-01-16,88.03,88.03,paid,27
+CLM-0000297,MBR-01168,P006,Cedar Park Family Practice,97110,Physical therapy session,Mental Health,50-64,F,2023-01-16,174.38,174.38,paid,20
+CLM-0000296,MBR-01663,P003,Northgate Clinic,99213,"Office visit, established patient",Musculoskeletal,35-49,M,2023-01-16,158.4,158.4,paid,19
+CLM-0000295,MBR-00856,P003,Northgate Clinic,97110,Physical therapy session,Cardiovascular,18-34,M,2023-01-16,145.84,145.84,paid,24
+CLM-0000304,MBR-00811,P005,Harborview Urgent Care,93000,Electrocardiogram (ECG),Metabolic / Endocrine,50-64,M,2023-01-16,163.59,163.59,paid,56
+CLM-0000328,MBR-01504,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Metabolic / Endocrine,50-64,F,2023-01-17,28.82,28.82,paid,22
+CLM-0000329,MBR-01244,P006,Cedar Park Family Practice,45378,"Colonoscopy, diagnostic",Preventive / Screening,50-64,F,2023-01-17,1910.77,1910.77,paid,46
+CLM-0000330,MBR-00422,P003,Northgate Clinic,70553,MRI brain with contrast,Metabolic / Endocrine,35-49,F,2023-01-17,2759.21,2759.21,paid,36
+CLM-0000331,MBR-00946,P006,Cedar Park Family Practice,74177,CT abdomen/pelvis with contrast,Mental Health,50-64,M,2023-01-17,1473.58,1473.58,paid,58
+CLM-0000335,MBR-01416,P004,Summit Imaging Center,97110,Physical therapy session,Respiratory,50-64,F,2023-01-17,136.33,136.33,paid,30
+CLM-0000332,MBR-01709,P004,Summit Imaging Center,45378,"Colonoscopy, diagnostic",Digestive,50-64,F,2023-01-17,1125.6,1125.6,paid,33
+CLM-0000333,MBR-01068,P006,Cedar Park Family Practice,70553,MRI brain with contrast,Neurological,65+,F,2023-01-17,3811.96,1621.2,partial,59
+CLM-0000334,MBR-00138,P002,Lakeside Medical Center,99213,"Office visit, established patient",Neurological,35-49,F,2023-01-17,290.5,0.0,denied,0
+CLM-0000327,MBR-01764,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Cardiovascular,65+,M,2023-01-17,206.3,206.3,paid,48
+CLM-0000336,MBR-00283,P008,Valley Diagnostic Labs,80053,Comprehensive metabolic panel,Preventive / Screening,35-49,F,2023-01-17,117.44,117.44,paid,35
+CLM-0000326,MBR-00843,P001,Riverside General Hospital,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-17,210.22,210.22,paid,49
+CLM-0000318,MBR-01130,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,M,2023-01-17,114.11,114.11,paid,53
+CLM-0000324,MBR-01068,P001,Riverside General Hospital,70553,MRI brain with contrast,Respiratory,35-49,F,2023-01-17,2358.68,2358.68,paid,59
+CLM-0000315,MBR-01765,P002,Lakeside Medical Center,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,F,2023-01-17,163.01,163.01,paid,42
+CLM-0000316,MBR-00664,P005,Harborview Urgent Care,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,M,2023-01-17,240.61,240.61,paid,42
+CLM-0000317,MBR-01373,P008,Valley Diagnostic Labs,90837,"Psychotherapy session, 60 min",Neurological,65+,M,2023-01-17,198.98,198.98,paid,45
+CLM-0000319,MBR-01798,P004,Summit Imaging Center,45378,"Colonoscopy, diagnostic",Respiratory,35-49,M,2023-01-17,1212.07,1212.07,paid,15
+CLM-0000314,MBR-01855,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Neurological,65+,F,2023-01-17,139.23,139.23,paid,58
+CLM-0000321,MBR-01347,P005,Harborview Urgent Care,99213,"Office visit, established patient",Cardiovascular,50-64,M,2023-01-17,133.48,133.48,paid,14
+CLM-0000322,MBR-01377,P005,Harborview Urgent Care,74177,CT abdomen/pelvis with contrast,Metabolic / Endocrine,50-64,F,2023-01-17,1773.15,1773.15,paid,38
+CLM-0000323,MBR-01504,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Digestive,35-49,F,2023-01-17,35.59,35.59,paid,33
+CLM-0000320,MBR-00549,P003,Northgate Clinic,45378,"Colonoscopy, diagnostic",Metabolic / Endocrine,50-64,M,2023-01-17,2658.79,2658.79,paid,55
+CLM-0000325,MBR-01729,P005,Harborview Urgent Care,99213,"Office visit, established patient",Cardiovascular,18-34,M,2023-01-17,207.27,207.27,paid,59
+CLM-0000346,MBR-00532,P003,Northgate Clinic,97110,Physical therapy session,Cardiovascular,65+,F,2023-01-18,124.85,124.85,paid,28
+CLM-0000354,MBR-01130,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Musculoskeletal,50-64,F,2023-01-18,91.21,91.21,paid,50
+CLM-0000353,MBR-00873,P006,Cedar Park Family Practice,93000,Electrocardiogram (ECG),Metabolic / Endocrine,65+,F,2023-01-18,129.55,129.55,paid,58
+CLM-0000352,MBR-00472,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Cardiovascular,18-34,F,2023-01-18,1939.45,1939.45,paid,36
+CLM-0000351,MBR-01011,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Musculoskeletal,65+,M,2023-01-18,37.7,37.7,paid,46
+CLM-0000350,MBR-01162,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Digestive,18-34,F,2023-01-18,519.11,519.11,paid,18
+CLM-0000349,MBR-00725,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Respiratory,50-64,M,2023-01-18,277.46,277.46,paid,57
+CLM-0000348,MBR-01273,P006,Cedar Park Family Practice,99284,Emergency department visit,Neurological,18-34,F,2023-01-18,814.23,814.23,paid,46
+CLM-0000347,MBR-01632,P003,Northgate Clinic,99213,"Office visit, established patient",Preventive / Screening,18-34,F,2023-01-18,199.27,199.27,paid,57
+CLM-0000345,MBR-00153,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Neurological,65+,F,2023-01-18,1417.76,1417.76,paid,52
+CLM-0000343,MBR-00245,P001,Riverside General Hospital,99213,"Office visit, established patient",Preventive / Screening,18-34,F,2023-01-18,162.49,162.49,paid,12
+CLM-0000342,MBR-00882,P005,Harborview Urgent Care,99213,"Office visit, established patient",Cardiovascular,50-64,F,2023-01-18,318.23,318.23,paid,55
+CLM-0000341,MBR-00679,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Preventive / Screening,35-49,F,2023-01-18,29.32,29.32,paid,42
+CLM-0000340,MBR-00949,P002,Lakeside Medical Center,99284,Emergency department visit,Preventive / Screening,50-64,M,2023-01-18,548.42,548.42,paid,38
+CLM-0000339,MBR-00082,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,50-64,F,2023-01-18,166.32,166.32,paid,32
+CLM-0000338,MBR-01108,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Cardiovascular,18-34,M,2023-01-18,15.22,15.22,paid,49
+CLM-0000337,MBR-00329,P002,Lakeside Medical Center,99213,"Office visit, established patient",Digestive,35-49,F,2023-01-18,146.35,146.35,paid,42
+CLM-0000344,MBR-01966,P002,Lakeside Medical Center,99213,"Office visit, established patient",Neurological,35-49,M,2023-01-18,165.79,165.79,paid,38
+CLM-0000368,MBR-01527,P003,Northgate Clinic,99213,"Office visit, established patient",Digestive,35-49,M,2023-01-19,182.93,182.93,paid,26
+CLM-0000369,MBR-01243,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Mental Health,18-34,F,2023-01-19,76.09,76.09,paid,13
+CLM-0000370,MBR-01839,P008,Valley Diagnostic Labs,74177,CT abdomen/pelvis with contrast,Musculoskeletal,18-34,M,2023-01-19,1169.18,1169.18,paid,29
+CLM-0000371,MBR-01196,P005,Harborview Urgent Care,97110,Physical therapy session,Musculoskeletal,50-64,F,2023-01-19,147.3,147.3,paid,44
+CLM-0000375,MBR-00615,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Cardiovascular,35-49,F,2023-01-19,109.73,109.73,paid,13
+CLM-0000373,MBR-01448,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Digestive,65+,F,2023-01-19,236.45,236.45,paid,24
+CLM-0000374,MBR-01118,P006,Cedar Park Family Practice,70450,CT head/brain without contrast,Cardiovascular,35-49,M,2023-01-19,796.07,796.07,paid,7
+CLM-0000376,MBR-00237,P002,Lakeside Medical Center,99213,"Office visit, established patient",Cardiovascular,50-64,M,2023-01-19,207.23,207.23,paid,31
+CLM-0000367,MBR-00853,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Neurological,18-34,M,2023-01-19,230.97,230.97,paid,14
+CLM-0000372,MBR-01411,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Musculoskeletal,50-64,F,2023-01-19,28.77,28.77,paid,20
+CLM-0000366,MBR-00945,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Metabolic / Endocrine,65+,F,2023-01-19,220.36,220.36,paid,7
+CLM-0000363,MBR-00414,P002,Lakeside Medical Center,90837,"Psychotherapy session, 60 min",Cardiovascular,50-64,M,2023-01-19,220.81,220.81,paid,33
+CLM-0000364,MBR-01081,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Neurological,35-49,M,2023-01-19,132.23,132.23,paid,17
+CLM-0000355,MBR-00659,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Neurological,18-34,F,2023-01-19,24.5,24.5,paid,42
+CLM-0000357,MBR-00418,P004,Summit Imaging Center,99213,"Office visit, established patient",Cardiovascular,35-49,M,2023-01-19,286.25,286.25,paid,48
+CLM-0000358,MBR-00342,P007,Metro Orthopedic Institute,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,50-64,M,2023-01-19,126.17,126.17,paid,16
+CLM-0000359,MBR-00715,P005,Harborview Urgent Care,70450,CT head/brain without contrast,Metabolic / Endocrine,35-49,M,2023-01-19,1209.55,0.0,denied,0
+CLM-0000356,MBR-01984,P003,Northgate Clinic,99213,"Office visit, established patient",Digestive,50-64,F,2023-01-19,281.92,281.92,paid,54
+CLM-0000361,MBR-00453,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Metabolic / Endocrine,50-64,M,2023-01-19,161.33,161.33,paid,8
+CLM-0000362,MBR-00556,P006,Cedar Park Family Practice,93000,Electrocardiogram (ECG),Musculoskeletal,35-49,F,2023-01-19,126.14,126.14,paid,40
+CLM-0000365,MBR-01802,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Preventive / Screening,35-49,M,2023-01-19,234.27,234.27,paid,26
+CLM-0000360,MBR-00359,P003,Northgate Clinic,90837,"Psychotherapy session, 60 min",Mental Health,35-49,M,2023-01-19,250.09,250.09,paid,53
+CLM-0000387,MBR-01263,P004,Summit Imaging Center,93000,Electrocardiogram (ECG),Musculoskeletal,35-49,M,2023-01-20,105.49,105.49,paid,50
+CLM-0000392,MBR-00792,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,M,2023-01-20,169.45,169.45,paid,10
+CLM-0000391,MBR-00763,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Respiratory,65+,M,2023-01-20,31.71,31.71,paid,20
+CLM-0000390,MBR-01667,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Neurological,18-34,F,2023-01-20,214.42,214.42,paid,36
+CLM-0000389,MBR-01439,P006,Cedar Park Family Practice,80053,Comprehensive metabolic panel,Cardiovascular,50-64,F,2023-01-20,114.78,114.78,paid,53
+CLM-0000388,MBR-00858,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Mental Health,18-34,F,2023-01-20,24.42,24.42,paid,51
+CLM-0000386,MBR-01255,P002,Lakeside Medical Center,99213,"Office visit, established patient",Digestive,18-34,F,2023-01-20,159.94,159.94,paid,11
+CLM-0000385,MBR-01867,P007,Metro Orthopedic Institute,70553,MRI brain with contrast,Digestive,35-49,M,2023-01-20,3867.5,3867.5,paid,16
+CLM-0000383,MBR-00256,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Musculoskeletal,50-64,F,2023-01-20,368.84,368.84,paid,25
+CLM-0000382,MBR-01211,P001,Riverside General Hospital,70553,MRI brain with contrast,Cardiovascular,35-49,M,2023-01-20,1077.08,1077.08,paid,32
+CLM-0000381,MBR-01707,P006,Cedar Park Family Practice,70450,CT head/brain without contrast,Cardiovascular,65+,F,2023-01-20,819.24,593.31,partial,40
+CLM-0000380,MBR-01508,P003,Northgate Clinic,97110,Physical therapy session,Metabolic / Endocrine,18-34,F,2023-01-20,143.33,82.04,partial,56
+CLM-0000379,MBR-00301,P001,Riverside General Hospital,99284,Emergency department visit,Musculoskeletal,65+,F,2023-01-20,923.22,923.22,paid,32
+CLM-0000378,MBR-00421,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Respiratory,50-64,M,2023-01-20,137.38,137.38,paid,56
+CLM-0000377,MBR-00063,P001,Riverside General Hospital,99284,Emergency department visit,Cardiovascular,35-49,F,2023-01-20,2290.21,2290.21,paid,48
+CLM-0000384,MBR-00030,P004,Summit Imaging Center,97110,Physical therapy session,Digestive,35-49,F,2023-01-20,110.09,110.09,paid,54
+CLM-0000406,MBR-01612,P002,Lakeside Medical Center,97110,Physical therapy session,Neurological,35-49,F,2023-01-21,125.37,125.37,paid,33
+CLM-0000408,MBR-01593,P001,Riverside General Hospital,36415,Venipuncture / blood draw,Digestive,18-34,F,2023-01-21,18.99,18.99,paid,19
+CLM-0000409,MBR-01646,P003,Northgate Clinic,45378,"Colonoscopy, diagnostic",Mental Health,18-34,M,2023-01-21,2762.85,2762.85,paid,59
+CLM-0000410,MBR-00091,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Neurological,65+,F,2023-01-21,25.04,25.04,paid,39
+CLM-0000411,MBR-00682,P001,Riverside General Hospital,99284,Emergency department visit,Respiratory,35-49,F,2023-01-21,738.11,738.11,paid,54
+CLM-0000415,MBR-01764,P005,Harborview Urgent Care,99213,"Office visit, established patient",Neurological,18-34,M,2023-01-21,264.66,264.66,paid,57
+CLM-0000413,MBR-00339,P005,Harborview Urgent Care,99213,"Office visit, established patient",Metabolic / Endocrine,50-64,M,2023-01-21,171.38,171.38,paid,41
+CLM-0000414,MBR-01483,P001,Riverside General Hospital,97110,Physical therapy session,Mental Health,18-34,M,2023-01-21,96.88,55.27,partial,56
+CLM-0000416,MBR-00896,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Preventive / Screening,65+,F,2023-01-21,142.52,142.52,paid,27
+CLM-0000412,MBR-00916,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Neurological,50-64,F,2023-01-21,24.68,24.68,paid,58
+CLM-0000405,MBR-01117,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Neurological,18-34,F,2023-01-21,131.1,131.1,paid,56
+CLM-0000407,MBR-01383,P001,Riverside General Hospital,90837,"Psychotherapy session, 60 min",Musculoskeletal,35-49,F,2023-01-21,188.62,188.62,paid,19
+CLM-0000403,MBR-00522,P002,Lakeside Medical Center,99213,"Office visit, established patient",Musculoskeletal,65+,M,2023-01-21,241.49,241.49,paid,41
+CLM-0000404,MBR-01649,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Preventive / Screening,65+,F,2023-01-21,29.98,29.98,paid,38
+CLM-0000394,MBR-01008,P004,Summit Imaging Center,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,F,2023-01-21,150.08,150.08,paid,10
+CLM-0000395,MBR-00651,P001,Riverside General Hospital,45378,"Colonoscopy, diagnostic",Metabolic / Endocrine,50-64,F,2023-01-21,2784.65,2784.65,paid,19
+CLM-0000396,MBR-01243,P003,Northgate Clinic,99284,Emergency department visit,Cardiovascular,65+,M,2023-01-21,713.05,537.48,partial,8
+CLM-0000397,MBR-01809,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Preventive / Screening,35-49,F,2023-01-21,83.15,83.15,paid,59
+CLM-0000393,MBR-01253,P003,Northgate Clinic,99213,"Office visit, established patient",Digestive,35-49,M,2023-01-21,204.47,204.47,paid,38
+CLM-0000399,MBR-01401,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Digestive,18-34,F,2023-01-21,366.93,366.93,paid,35
+CLM-0000400,MBR-01902,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Musculoskeletal,35-49,F,2023-01-21,33.92,33.92,paid,35
+CLM-0000401,MBR-01805,P004,Summit Imaging Center,90837,"Psychotherapy session, 60 min",Cardiovascular,18-34,M,2023-01-21,138.72,138.72,paid,36
+CLM-0000402,MBR-00937,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Digestive,65+,F,2023-01-21,136.16,136.16,paid,48
+CLM-0000398,MBR-01247,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,F,2023-01-21,93.71,93.71,paid,24
+CLM-0000439,MBR-01987,P003,Northgate Clinic,93000,Electrocardiogram (ECG),Cardiovascular,50-64,F,2023-01-22,72.9,49.51,partial,51
+CLM-0000438,MBR-01374,P005,Harborview Urgent Care,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,M,2023-01-22,256.91,256.91,paid,43
+CLM-0000437,MBR-00634,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Metabolic / Endocrine,65+,M,2023-01-22,120.64,120.64,paid,30
+CLM-0000436,MBR-01395,P005,Harborview Urgent Care,36415,Venipuncture / blood draw,Preventive / Screening,35-49,M,2023-01-22,40.45,40.45,paid,36
+CLM-0000435,MBR-00715,P004,Summit Imaging Center,36415,Venipuncture / blood draw,Digestive,18-34,M,2023-01-22,23.93,23.93,paid,13
+CLM-0000434,MBR-01350,P005,Harborview Urgent Care,97110,Physical therapy session,Metabolic / Endocrine,35-49,F,2023-01-22,136.29,136.29,paid,13
+CLM-0000433,MBR-01042,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Metabolic / Endocrine,35-49,M,2023-01-22,1481.73,0.0,denied,0
+CLM-0000432,MBR-01024,P007,Metro Orthopedic Institute,74177,CT abdomen/pelvis with contrast,Respiratory,50-64,M,2023-01-22,2519.25,0.0,denied,0
+CLM-0000431,MBR-01058,P007,Metro Orthopedic Institute,93000,Electrocardiogram (ECG),Neurological,50-64,F,2023-01-22,143.11,143.11,paid,53
+CLM-0000430,MBR-01362,P003,Northgate Clinic,36415,Venipuncture / blood draw,Mental Health,65+,M,2023-01-22,29.13,29.13,paid,50
+CLM-0000429,MBR-01300,P004,Summit Imaging Center,45378,"Colonoscopy, diagnostic",Respiratory,18-34,F,2023-01-22,2640.6,2640.6,paid,14
+CLM-0000426,MBR-01087,P002,Lakeside Medical Center,70450,CT head/brain without contrast,Cardiovascular,35-49,M,2023-01-22,954.28,954.28,paid,18
+CLM-0000427,MBR-01061,P006,Cedar Park Family Practice,45378,"Colonoscopy, diagnostic",Cardiovascular,35-49,F,2023-01-22,1576.03,760.55,partial,45
+CLM-0000428,MBR-00190,P002,Lakeside Medical Center,99213,"Office visit, established patient",Neurological,18-34,F,2023-01-22,200.01,200.01,paid,17
+CLM-0000418,MBR-01127,P001,Riverside General Hospital,99213,"Office visit, established patient",Preventive / Screening,18-34,M,2023-01-22,168.36,168.36,paid,32
+CLM-0000419,MBR-00480,P007,Metro Orthopedic Institute,99213,"Office visit, established patient",Metabolic / Endocrine,35-49,F,2023-01-22,172.64,172.64,paid,40
+CLM-0000420,MBR-01886,P001,Riverside General Hospital,70553,MRI brain with contrast,Metabolic / Endocrine,65+,M,2023-01-22,2530.83,2530.83,paid,29
+CLM-0000417,MBR-00889,P002,Lakeside Medical Center,36415,Venipuncture / blood draw,Digestive,35-49,M,2023-01-22,17.16,17.16,paid,27
+CLM-0000422,MBR-01325,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Digestive,18-34,F,2023-01-22,22.85,22.85,paid,37
+CLM-0000423,MBR-01721,P006,Cedar Park Family Practice,80053,Comprehensive metabolic panel,Neurological,18-34,F,2023-01-22,170.02,170.02,paid,36
+CLM-0000424,MBR-01760,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Digestive,18-34,F,2023-01-22,191.54,191.54,paid,28
+CLM-0000425,MBR-00328,P001,Riverside General Hospital,99213,"Office visit, established patient",Digestive,35-49,F,2023-01-22,349.46,215.57,partial,24
+CLM-0000421,MBR-00706,P002,Lakeside Medical Center,99213,"Office visit, established patient",Cardiovascular,35-49,M,2023-01-22,366.32,113.65,partial,37
+CLM-0000450,MBR-01275,P001,Riverside General Hospital,74177,CT abdomen/pelvis with contrast,Respiratory,18-34,F,2023-01-23,1004.78,1004.78,paid,50
+CLM-0000458,MBR-00337,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Metabolic / Endocrine,65+,M,2023-01-23,171.33,171.33,paid,33
+CLM-0000456,MBR-01667,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Respiratory,50-64,F,2023-01-23,31.84,31.84,paid,22
+CLM-0000455,MBR-01236,P008,Valley Diagnostic Labs,70450,CT head/brain without contrast,Metabolic / Endocrine,50-64,M,2023-01-23,782.22,782.22,paid,14
+CLM-0000454,MBR-01105,P006,Cedar Park Family Practice,45378,"Colonoscopy, diagnostic",Respiratory,65+,F,2023-01-23,2079.61,2079.61,paid,44
+CLM-0000453,MBR-01502,P003,Northgate Clinic,36415,Venipuncture / blood draw,Neurological,35-49,M,2023-01-23,46.47,46.47,paid,15
+CLM-0000452,MBR-00508,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Respiratory,35-49,M,2023-01-23,32.74,32.74,paid,13
+CLM-0000451,MBR-00573,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Mental Health,65+,F,2023-01-23,35.21,35.21,paid,58
+CLM-0000449,MBR-01869,P006,Cedar Park Family Practice,80053,Comprehensive metabolic panel,Respiratory,18-34,M,2023-01-23,101.26,101.26,paid,58
+CLM-0000457,MBR-01138,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Digestive,35-49,F,2023-01-23,38.61,38.61,paid,28
+CLM-0000447,MBR-01856,P003,Northgate Clinic,99213,"Office visit, established patient",Digestive,18-34,F,2023-01-23,107.73,53.11,partial,37
+CLM-0000446,MBR-00972,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Musculoskeletal,65+,F,2023-01-23,163.6,118.69,partial,34
+CLM-0000445,MBR-00169,P005,Harborview Urgent Care,93000,Electrocardiogram (ECG),Mental Health,18-34,F,2023-01-23,161.44,161.44,paid,42
+CLM-0000444,MBR-01352,P002,Lakeside Medical Center,93000,Electrocardiogram (ECG),Respiratory,18-34,M,2023-01-23,85.23,85.23,paid,15
+CLM-0000443,MBR-00564,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Preventive / Screening,35-49,F,2023-01-23,208.41,208.41,paid,17
+CLM-0000442,MBR-01825,P001,Riverside General Hospital,99213,"Office visit, established patient",Metabolic / Endocrine,18-34,F,2023-01-23,121.91,121.91,paid,59
+CLM-0000441,MBR-01545,P002,Lakeside Medical Center,99284,Emergency department visit,Neurological,65+,F,2023-01-23,1189.1,1189.1,paid,12
+CLM-0000440,MBR-01577,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Neurological,18-34,M,2023-01-23,258.18,258.18,paid,16
+CLM-0000448,MBR-01216,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Musculoskeletal,50-64,F,2023-01-23,105.45,105.45,paid,8
+CLM-0000472,MBR-01651,P007,Metro Orthopedic Institute,93000,Electrocardiogram (ECG),Metabolic / Endocrine,35-49,F,2023-01-24,186.86,186.86,paid,51
+CLM-0000471,MBR-00604,P003,Northgate Clinic,36415,Venipuncture / blood draw,Mental Health,50-64,M,2023-01-24,27.74,27.74,paid,55
+CLM-0000470,MBR-01482,P008,Valley Diagnostic Labs,90837,"Psychotherapy session, 60 min",Respiratory,65+,F,2023-01-24,182.66,182.66,paid,10
+CLM-0000469,MBR-01983,P006,Cedar Park Family Practice,90837,"Psychotherapy session, 60 min",Cardiovascular,18-34,M,2023-01-24,261.25,261.25,paid,52
+CLM-0000468,MBR-00612,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Musculoskeletal,35-49,F,2023-01-24,192.23,192.23,paid,18
+CLM-0000467,MBR-01235,P007,Metro Orthopedic Institute,36415,Venipuncture / blood draw,Preventive / Screening,35-49,F,2023-01-24,33.18,18.17,partial,20
+CLM-0000466,MBR-01157,P003,Northgate Clinic,99213,"Office visit, established patient",Digestive,18-34,F,2023-01-24,162.78,162.78,paid,51
+CLM-0000464,MBR-01944,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Musculoskeletal,35-49,M,2023-01-24,230.49,230.49,paid,15
+CLM-0000463,MBR-01607,P003,Northgate Clinic,74177,CT abdomen/pelvis with contrast,Mental Health,65+,F,2023-01-24,827.44,827.44,paid,57
+CLM-0000462,MBR-01516,P007,Metro Orthopedic Institute,27447,Total knee arthroplasty,Digestive,50-64,F,2023-01-24,38306.91,38306.91,paid,57
+CLM-0000461,MBR-00948,P002,Lakeside Medical Center,99284,Emergency department visit,Preventive / Screening,65+,F,2023-01-24,2501.45,2501.45,paid,11
+CLM-0000460,MBR-00302,P005,Harborview Urgent Care,80053,Comprehensive metabolic panel,Mental Health,18-34,F,2023-01-24,52.5,52.5,paid,47
+CLM-0000459,MBR-00752,P007,Metro Orthopedic Institute,90837,"Psychotherapy session, 60 min",Musculoskeletal,35-49,M,2023-01-24,231.42,231.42,paid,18
+CLM-0000465,MBR-00557,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Cardiovascular,50-64,M,2023-01-24,100.59,100.59,paid,43
+CLM-0000485,MBR-00223,P001,Riverside General Hospital,80053,Comprehensive metabolic panel,Musculoskeletal,18-34,M,2023-01-25,169.8,169.8,paid,30
+CLM-0000486,MBR-01892,P005,Harborview Urgent Care,97110,Physical therapy session,Respiratory,18-34,M,2023-01-25,118.07,118.07,paid,16
+CLM-0000487,MBR-01746,P001,Riverside General Hospital,36415,Venipuncture / blood draw,Respiratory,35-49,F,2023-01-25,31.84,31.84,paid,9
+CLM-0000488,MBR-01173,P002,Lakeside Medical Center,99213,"Office visit, established patient",Metabolic / Endocrine,35-49,M,2023-01-25,122.62,122.62,paid,40
+CLM-0000489,MBR-00836,P002,Lakeside Medical Center,90837,"Psychotherapy session, 60 min",Digestive,18-34,M,2023-01-25,272.6,272.6,paid,13
+CLM-0000493,MBR-01082,P008,Valley Diagnostic Labs,80053,Comprehensive metabolic panel,Digestive,65+,F,2023-01-25,176.65,176.65,paid,36
+CLM-0000491,MBR-00797,P008,Valley Diagnostic Labs,99213,"Office visit, established patient",Mental Health,35-49,F,2023-01-25,141.16,0.0,denied,0
+CLM-0000492,MBR-01437,P002,Lakeside Medical Center,99284,Emergency department visit,Mental Health,18-34,F,2023-01-25,814.26,814.26,paid,42
+CLM-0000494,MBR-01502,P003,Northgate Clinic,80053,Comprehensive metabolic panel,Digestive,65+,F,2023-01-25,89.24,89.24,paid,10
+CLM-0000490,MBR-00540,P006,Cedar Park Family Practice,99284,Emergency department visit,Neurological,65+,M,2023-01-25,1219.42,1219.42,paid,33
+CLM-0000484,MBR-00432,P006,Cedar Park Family Practice,97110,Physical therapy session,Digestive,50-64,M,2023-01-25,114.69,114.69,paid,14
+CLM-0000477,MBR-01673,P002,Lakeside Medical Center,99213,"Office visit, established patient",Neurological,18-34,M,2023-01-25,302.58,302.58,paid,25
+CLM-0000482,MBR-01733,P005,Harborview Urgent Care,97110,Physical therapy session,Neurological,50-64,F,2023-01-25,192.28,192.28,paid,25
+CLM-0000483,MBR-00488,P008,Valley Diagnostic Labs,36415,Venipuncture / blood draw,Preventive / Screening,35-49,M,2023-01-25,22.35,22.35,paid,8
+CLM-0000474,MBR-00264,P006,Cedar Park Family Practice,99213,"Office visit, established patient",Musculoskeletal,18-34,M,2023-01-25,199.83,199.83,paid,23
+CLM-0000475,MBR-01225,P002,Lakeside Medical Center,74177,CT abdomen/pelvis with contrast,Respiratory,50-64,F,2023-01-25,2092.69,2092.69,paid,45
+CLM-0000476,MBR-00870,P002,Lakeside Medical Center,99213,"Office visit, established patient",Musculoskeletal,35-49,M,2023-01-25,196.89,196.89,paid,50
+CLM-0000473,MBR-00727,P001,Riverside General Hospital,99284,Emergency department visit,Cardiovascular,50-64,F,2023-01-25,1106.47,1106.47,paid,43
+CLM-0000478,MBR-01539,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Metabolic / Endocrine,50-64,F,2023-01-25,87.11,87.11,paid,54
+CLM-0000479,MBR-00095,P003,Northgate Clinic,99213,"Office visit, established patient",Mental Health,50-64,M,2023-01-25,150.76,150.76,paid,47
+CLM-0000480,MBR-01194,P004,Summit Imaging Center,80053,Comprehensive metabolic panel,Respiratory,18-34,M,2023-01-25,77.38,40.74,partial,39
+CLM-0000481,MBR-01040,P003,Northgate Clinic,74177,CT abdomen/pelvis with contrast,Musculoskeletal,35-49,M,2023-01-25,952.63,952.63,paid,28
+CLM-0000514,MBR-00282,P007,Metro Orthopedic Institute,80053,Comprehensive metabolic panel,Preventive / Screening,50-64,M,2023-01-26,106.32,106.32,paid,37
+CLM-0000513,MBR-00412,P001,Riverside General Hospital,36415,Venipuncture / blood draw,Cardiovascular,35-49,M,2023-01-26,30.84,30.84,paid,30
+CLM-0000512,MBR-00631,P002,Lakeside Medical Center,80053,Comprehensive metabolic panel,Metabolic / Endocrine,18-34,M,2023-01-26,81.77,81.77,paid,21
+CLM-0000515,MBR-00050,P006,Cedar Park Family Practice,36415,Venipuncture / blood draw,Preventive / Screening,18-34,M,2023-01-26,24.19,24.19,paid,48
+CLM-0000511,MBR-00969,P003,Northgate Clinic,99213,"Office visit, established patient",Preventive / Screening,18-34,F,2023-01-26,134.75,134.75,paid,59
+CLM-0000510,MBR-01745,P004,Summit Imaging Center,99213,"Office visit, established patient",Digestive,35-49,F,2023-01-26,302.77,302.77,paid,8
